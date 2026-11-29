@@ -378,6 +378,10 @@ h3 {
 .org-logos img.logo-hu { height: 52px; }
 .org-logos img.logo-hpi { height: 44px; }
 .org-logos img.logo-tencent { height: 22px; }
+.sponsor-logos { justify-content: center; }
+.sponsor-logos a { display: inline-flex; transition: opacity .2s; }
+.sponsor-logos a:hover { opacity: .75; }
+.sponsor-logos img { height: 48px; max-width: 240px; }
 
 /* ── CFP (merged: intro + topics + submission types + dates) ── */
 .cfp-layout {
