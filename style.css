@@ -378,6 +378,7 @@ h3 {
 .org-logos img.logo-hu { height: 52px; }
 .org-logos img.logo-hpi { height: 44px; }
 .org-logos img.logo-tencent { height: 22px; }
+.sponsor-note { font-size: var(--fs-sm); color: var(--muted); margin: 1rem 0 0; text-align: center; max-width: none; }
 .sponsor-logos { justify-content: center; }
 .sponsor-logos a { display: inline-flex; transition: opacity .2s; }
 .sponsor-logos a:hover { opacity: .75; }
