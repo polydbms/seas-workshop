@@ -1,6 +1,6 @@
 # SEAS @ FSE 2027
 
-> SEAS is the 1st International Workshop on Software Engineering for Agentic Scientific Workflows, a one-day workshop co-located with FSE 2027 (ACM International Conference on the Foundations of Software Engineering) in Shenzhen, China, on July 12 or 13, 2027 (the exact day is set by FSE). It brings software engineering, scientific workflow, and AI researchers together to engineer agentic scientific workflows as reliable, end-to-end systems.
+> SEAS is the 1st International Workshop on Software Engineering for Agentic Scientific Workflows, a one-day workshop co-located with FSE 2027 (ACM International Conference on the Foundations of Software Engineering) in Shenzhen, China, on July 12, 2027. It brings software engineering, scientific workflow, and AI researchers together to engineer agentic scientific workflows as reliable, end-to-end systems.
 
 Website: https://seas-workshop.org/
 Host conference: https://conf.researchr.org/home/fse-2027
@@ -13,7 +13,7 @@ All deadlines are 23:59 Anywhere on Earth (AoE, UTC-12).
 - Submission deadline: February 11, 2027
 - Author notification: March 18, 2027
 - Camera-ready deadline: April 8, 2027
-- Workshop: July 12 or July 13, 2027, as scheduled by FSE
+- Workshop: July 12, 2027
 
 ## Call for papers
 
