@@ -269,19 +269,25 @@ h1 .h1-pre {
   display: inline-block;
 }
 .btn-fill:hover { opacity: .85; color: #0D2320; }
-.btn-ghost {
+.cta-row { align-items: center; column-gap: 18px; }
+.cta-note {
   font-family: 'Outfit', sans-serif;
-  font-weight: 600;
   font-size: var(--fs-sm);
-  border: 1.5px solid rgba(155,194,184,.35);
-  color: var(--hero-text);
-  padding: 10px 22px;
-  border-radius: 8px;
-  text-decoration: none;
-  transition: border-color .15s, background .15s;
-  display: inline-block;
+  color: var(--hero-muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: none;
+  margin: 0;
 }
-.btn-ghost:hover { border-color: rgba(155,194,184,.65); background: rgba(155,194,184,.1); color: var(--hero-text); }
+.cta-note a { color: var(--hero-text); text-underline-offset: 3px; text-decoration-color: rgba(155,194,184,.6); }
+.cta-note a:hover { color: var(--hero-acc); }
+.live-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--hero-acc);
+  box-shadow: 0 0 0 3px rgba(155,194,184,.22);
+  flex-shrink: 0;
+}
 
 /* ── Layout ──────────────────────────────────────────── */
 main {
@@ -495,6 +501,21 @@ h3 {
   padding: 10px 18px;
   max-width: none;
 }
+.sidebar-cta {
+  display: block;
+  margin: 0 18px 16px;
+  padding: 9px 14px;
+  text-align: center;
+  font-family: 'Outfit', sans-serif;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: opacity .15s;
+}
+.sidebar-cta:hover { opacity: .88; color: #fff; }
 
 /* ── Program ─────────────────────────────────────────── */
 .tentative-badge {
@@ -593,6 +614,9 @@ h3 {
 .placeholder-box + .placeholder-box { margin-top: 12px; }
 .placeholder-box.is-pending svg { color: var(--muted); }
 .placeholder-box.is-award svg { color: var(--warm); }
+.placeholder-box.is-submit { border-style: solid; }
+.placeholder-box.is-submit svg { color: var(--accent); }
+.placeholder-box.is-submit a { color: var(--accent); font-weight: 600; }
 
 /* ── Footer ──────────────────────────────────────────── */
 footer {

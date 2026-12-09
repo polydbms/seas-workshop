@@ -19,7 +19,7 @@ All deadlines are 23:59 Anywhere on Earth (AoE, UTC-12).
 
 SEAS invites contributions on the software engineering of agentic scientific workflows, from specification and modeling to validation, provenance, and domain applications. Research, experience reports, position papers, and demonstrations are welcome from the software engineering, scientific workflow, AI, data science, and process mining communities.
 
-The submission site is not open yet.
+Submissions are open on HotCRP: https://seas27.hotcrp.com
 
 ### Submission types
 
