@@ -3,7 +3,7 @@
 > SEAS is the 1st International Workshop on Software Engineering for Agentic Scientific Workflows, a one-day workshop co-located with FSE 2027 (ACM International Conference on the Foundations of Software Engineering) in Shenzhen, China, on July 12, 2027. It brings software engineering, scientific workflow, and AI researchers together to engineer agentic scientific workflows as reliable, end-to-end systems.
 
 Website: https://seas-workshop.org/
-Host conference: https://conf.researchr.org/home/fse-2027
+Host conference: FSE 2027, July 12-16, 2027, Shenzhen, China: https://conf.researchr.org/home/fse-2027
 Contact: binger.chen [at] hu-berlin.de
 
 ## Important dates
@@ -61,11 +61,11 @@ Keynote, two spotlight paper sessions, a poster & demo session, a panel discussi
 
 ## Organizers
 
-- Binger Chen, Humboldt-Universität zu Berlin, Germany
-- Saimir Bala, Hasso Plattner Institute, Germany
-- Chao Peng, Tencent, China
-- Haralampos Gavriilidis, ICSI & UC Berkeley, USA
-- Lingming Zhang, University of Illinois Urbana-Champaign, USA
-- Lars Grunske, Humboldt-Universität zu Berlin, Germany
+- Binger Chen, Humboldt-Universität zu Berlin, Germany: https://amor.cms.hu-berlin.de/~chenbing/
+- Saimir Bala, Hasso Plattner Institute, Germany: https://s41m1r.github.io/
+- Chao Peng, Tencent, China: https://chao-peng.github.io/
+- Haralampos Gavriilidis, ICSI & UC Berkeley, USA: https://harrygav.com/
+- Lingming Zhang, University of Illinois Urbana-Champaign, USA: https://lingming.cs.illinois.edu/
+- Lars Grunske, Humboldt-Universität zu Berlin, Germany: https://www.informatik.hu-berlin.de/de/Members/lars-grunske
 
 The program committee is listed at https://seas-workshop.org/#committee
