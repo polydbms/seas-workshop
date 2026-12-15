@@ -1,9 +1,9 @@
-# SEAS @ FSE 2027
+# SEAS @ ACM FSE 2027
 
 > SEAS is the 1st International Workshop on Software Engineering for Agentic Scientific Workflows, a one-day workshop co-located with FSE 2027 (ACM International Conference on the Foundations of Software Engineering) in Shenzhen, China, on July 12, 2027. It brings software engineering, scientific workflow, and AI researchers together to engineer agentic scientific workflows as reliable, end-to-end systems.
 
 Website: https://seas-workshop.org/
-Host conference: FSE 2027, July 12-16, 2027, Shenzhen, China: https://conf.researchr.org/home/fse-2027
+Host conference: ACM FSE 2027, July 12-16, 2027, Shenzhen, China: https://conf.researchr.org/home/fse-2027
 Contact: binger.chen [at] hu-berlin.de
 
 ## Important dates
