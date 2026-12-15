@@ -660,3 +660,29 @@ footer strong { color: var(--hero-text); }
 
 .fse-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .fse-link:hover { text-decoration-thickness: 2px; }
+
+/* ── Call for Papers page (/cfp/) ────────────────────── */
+.hero.hero-compact { padding-block: 56px 50px; }
+.hero-compact h1 { margin-bottom: 16px; }
+.hero-compact .hero-lead { margin-bottom: 28px; }
+.placeholder-box.is-note { border-style: solid; align-items: center; margin: 4px 0 22px; }
+.placeholder-box.is-note svg { color: var(--warm); margin-top: 0; }
+.sub-types + .placeholder-box { margin-top: 24px; }
+.cfp-full .cfp-main h2 { margin: 44px 0 14px; scroll-margin-top: calc(70px + env(safe-area-inset-top, 0px)); }
+.cfp-full .cfp-main h2:first-of-type { margin-top: 0; }
+.cfp-full .cfp-main h3 { margin: 22px 0 8px; }
+.cfp-full .cfp-main ul.plain { margin: 4px 0 14px 1.2em; color: var(--muted); font-size: var(--fs-base); }
+.cfp-full .cfp-main ul.plain li { margin-bottom: 6px; line-height: 1.65; }
+.cfp-full .cfp-main code { font-size: .92em; background: var(--surface2); border: 1px solid var(--border); border-radius: 5px; padding: 1px 5px; color: var(--text); }
+.cfp-full .cfp-main ol.plain { margin: 4px 0 14px 1.4em; color: var(--muted); font-size: var(--fs-base); }
+.cfp-full .cfp-main ol.plain li { margin-bottom: 8px; line-height: 1.65; padding-left: 4px; }
+.toc { list-style: none; padding: 10px 0; }
+.toc a { display: block; padding: 5px 18px; font-family: 'Outfit', sans-serif; font-size: var(--fs-sm); color: var(--muted); text-decoration: none; }
+.toc a:hover { color: var(--accent); }
+.toc a[aria-current] {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}

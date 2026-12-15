@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Call for Papers – SEAS @ FSE 2027</title>
+<meta name="description" content="Call for Papers for SEAS 2027, the 1st International Workshop on Software Engineering for Agentic Scientific Workflows, co-located with FSE 2027 in Shenzhen, China. Submissions due Feb 11, 2027.">
+<link rel="canonical" href="https://seas-workshop.org/cfp/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="Plain-text summary for LLMs and agents">
+
+<!-- Link previews (Slack, LinkedIn, X, email) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SEAS @ FSE 2027">
+<meta property="og:url" content="https://seas-workshop.org/cfp/">
+<meta property="og:title" content="Call for Papers – SEAS @ FSE 2027">
+<meta property="og:description" content="Submit to the 1st International Workshop on Software Engineering for Agentic Scientific Workflows, co-located with FSE 2027 in Shenzhen, China. Papers due Feb 11, 2027.">
+<meta property="og:image" content="https://seas-workshop.org/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SEAS @ FSE 2027: 1st International Workshop on Software Engineering for Agentic Scientific Workflows, Shenzhen, China">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Call for Papers – SEAS @ FSE 2027",
+  "url": "https://seas-workshop.org/cfp/",
+  "inLanguage": "en",
+  "about": {
+    "@type": "Event",
+    "name": "SEAS 2027: 1st International Workshop on Software Engineering for Agentic Scientific Workflows",
+    "url": "https://seas-workshop.org/",
+    "startDate": "2027-07-12",
+    "endDate": "2027-07-12"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "SEAS @ FSE 2027", "item": "https://seas-workshop.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Call for Papers", "item": "https://seas-workshop.org/cfp/" }
+    ]
+  }
+}
+</script>
+
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="brand" href="/"><img class="brand-logo" src="/assets/logo/seas-icon-square.svg" alt="" width="30" height="30"><span><em>SEAS</em> @ FSE '27</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+    <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+    <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+  </button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/#about">About</a></li>
+    <li><a href="/cfp/" aria-current="page">Call for Papers</a></li>
+    <li><a href="/#accepted-papers">Accepted Papers</a></li>
+    <li><a href="/#program">Program</a></li>
+    <li><a href="/#committee">Organization</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero hero-compact" id="top">
+  <div class="hero-inner">
+    <div class="eyebrow">Call for Papers</div>
+    <h1><span class="h1-pre">SEAS 2027: 1st International Workshop on</span>Software Engineering for<br><em>Agentic Scientific Workflows</em></h1>
+    <div class="hero-meta">
+      <span class="hero-badge">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <span>Co-located with <a class="fse-link" href="https://conf.researchr.org/home/fse-2027" target="_blank" rel="noopener">ACM FSE 2027</a>, Shenzhen, China</span>
+      </span>
+    </div>
+    <div class="cta-row">
+      <p class="cta-note"><span>Submission site: <a href="https://seas27.hotcrp.com" target="_blank" rel="noopener">HotCRP</a></span></p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="cfp" class="cfp-full">
+    <div class="cfp-layout">
+
+      <div class="cfp-main">
+        <h2 id="motivation">Motivation &amp; Goals</h2>
+        <p>Agentic systems are evolving from standalone AI assistants into complex workflows. In these workflows, agents, tools, models, data, and human experts jointly carry out scientific processes. Such workflows may be explicit, with control flow defined in advance. They may also be implicit, emerging at runtime from agent decisions and tool calls. Executions can follow different paths, and failures can arise from the interplay of components. At the same time, science demands validity, provenance, reproducibility, and expert oversight.</p>
+        <p>These are software engineering problems. Yet there is no shared understanding of how to specify, analyze, assure, and evolve agentic scientific workflows. SEAS treats the scientific workflow itself as the primary object of engineering and analysis. It brings together researchers and practitioners from software engineering, scientific workflows, AI, data management, business process management, and process mining. Domain scientists who build and use these workflows are equally welcome.</p>
+        <p>SEAS aims to:</p>
+        <ul class="plain">
+          <li>establish a shared vocabulary for explicit and implicit agentic scientific workflows,</li>
+          <li>identify their distinctive software engineering challenges,</li>
+          <li>bridge software engineering and the communities that build and use these workflows,</li>
+          <li>stimulate reusable benchmarks, reference workflows, datasets, and tools.</li>
+        </ul>
+        <p>The outcomes will feed into a community position paper with a shared research agenda.</p>
+
+        <h2 id="topics">Topics of Interest</h2>
+        <p>We welcome submissions on agentic scientific workflows in science and engineering, including but not limited to:</p>
+        <ul class="styled-list one-col">
+          <li><span class="item-text">Scientific intent and workflow specification</span></li>
+          <li><span class="item-text">Modeling, design, and knowledge representation</span></li>
+          <li><span class="item-text">Dynamic planning, workflow composition, and runtime adaptation</span></li>
+          <li><span class="item-text">Coordination among agents, tools, data, models, and humans, including multi-agent settings</span></li>
+          <li><span class="item-text">Data management and data engineering</span></li>
+          <li><span class="item-text">Scientific constraints, compliance, and workflow invariants</span></li>
+          <li><span class="item-text">Process mining and process analytics from workflow traces and event logs</span></li>
+          <li><span class="item-text">Validation, conformance checking, and assurance</span></li>
+          <li><span class="item-text">Failure diagnosis in autonomous scientific processes</span></li>
+          <li><span class="item-text">Provenance, reproducibility, and traceability</span></li>
+          <li><span class="item-text">Workflow evolution and stability of scientific conclusions</span></li>
+          <li><span class="item-text">Human oversight, safety, and privacy</span></li>
+          <li><span class="item-text">Evaluation and benchmarking</span></li>
+          <li><span class="item-text">Languages, platforms, and infrastructure</span></li>
+          <li><span class="item-text">Domain applications, empirical studies, and experience reports</span></li>
+        </ul>
+
+        <h2 id="submission-types">Submission Types</h2>
+        <p>SEAS welcomes early-stage and interdisciplinary work. All accepted submissions are published as extended abstracts. Extended abstracts are free of article processing charges. Authors may later develop their work into full papers for other conferences or journals. Please check the prior-publication policy of the target venue.</p>
+        <ol class="plain">
+          <li>Research and experience papers (up to 5 pages): preliminary results, empirical findings, methods, or lessons learned from building and using agentic scientific workflows.</li>
+          <li>Position and vision papers (up to 4 pages): emerging challenges, conceptual perspectives, or research directions. Provocative positions are welcome.</li>
+          <li>Demo, tool, dataset, and benchmark papers (up to 3 pages): systems, datasets, benchmarks, workflow environments, or other community resources. Demo and tool papers must include a link to a video of up to 4 minutes that demonstrates the work (e.g., shows the demo’s use in practice). For dataset and benchmark papers, a video is strongly recommended.</li>
+        </ol>
+        <p>Submissions must be PDF files in the two-column <a href="https://www.acm.org/publications/proceedings-template" target="_blank" rel="noopener">ACM Primary Article Template</a>. LaTeX users should use <code>\documentclass[sigconf,screen]{acmart}</code>. Word users should use the ACM Interim Template. Page limits include references. Review is single-blind, so submissions should include author names and affiliations. Camera-ready instructions follow with the notification.</p>
+
+        <h2 id="review">Review and Publication</h2>
+        <p>Each submission receives at least three reviews from the program committee. Criteria are relevance, clarity, originality, soundness where applicable, and potential to stimulate discussion. Submissions of types 2 (position and vision papers) and 3 (demo, tool, dataset, and benchmark papers) are not expected to offer the same level of evaluation as research and experience submissions.</p>
+        <p>Accepted papers will appear in the ACM Digital Library.</p>
+
+        <h2 id="award">Award</h2>
+        <p>One accepted paper will receive the SEAS Best Contribution Award. Selected authors will be invited to submit extended versions to a potential special issue of ACM Transactions on Autonomous and Adaptive Systems (TAAS).</p>
+
+        <h2 id="format">Workshop Format and Attendance</h2>
+        <p>SEAS is a one-day, on-site workshop. The program includes an invited keynote, spotlight presentations, a poster and demo session, a panel, and an interactive working session on terminology and research directions. Accepted papers will be presented as spotlight talks or in the poster and demo session.</p>
+        <p>At least one author of each accepted paper must register and present the work on site. If no author can attend, please contact the organizers as early as possible. Exceptions follow the FSE 2027 policy. Visa and invitation-letter information is provided by FSE 2027 on its website. Attendance is open to all registered FSE participants.</p>
+
+        <h2 id="policies">Policies</h2>
+        <p>Following the <a href="https://www2.sigsoft.org/policies/pcpolicy" target="_blank" rel="noopener">SIGSOFT conflict policy</a>, workshop organizers and their directly supervised students, postdocs, and employees may not submit to SEAS.</p>
+        <p>Submissions must be original and must not be under review at another refereed venue. Posting a preprint on arXiv is allowed. Authors must follow the <a href="https://www.acm.org/publications/policies/plagiarism-overview" target="_blank" rel="noopener">ACM Policy on Plagiarism</a> and the <a href="https://www.acm.org/publications/policies/simultaneous-submissions" target="_blank" rel="noopener">ACM Policy on Prior Publication and Simultaneous Submissions</a>.</p>
+        <p>By submitting your article to an ACM Publication, you are hereby acknowledging that you and your co-authors are subject to all ACM Publications Policies, including ACM's new Publications Policy on Research Involving Human Participants and Subjects. ACM requires an ORCID iD for all published authors.</p>
+        <p>SEAS follows the <a href="https://www.acm.org/publications/policies/new-acm-policy-on-authorship" target="_blank" rel="noopener">ACM Policy on Authorship</a>, including its rules on the use of generative AI tools. AI use in the research itself must be described in the paper. Submissions with fabricated or unverifiable references will be desk-rejected.</p>
+      </div>
+
+      <div class="cfp-sidebar">
+        <div class="sidebar-box">
+          <div class="sidebar-box-head">On this page</div>
+          <ul class="toc">
+            <li><a href="#motivation">Motivation &amp; Goals</a></li>
+            <li><a href="#topics">Topics of Interest</a></li>
+            <li><a href="#submission-types">Submission Types</a></li>
+            <li><a href="#review">Review and Publication</a></li>
+            <li><a href="#award">Award</a></li>
+            <li><a href="#format">Workshop Format and Attendance</a></li>
+            <li><a href="#policies">Policies</a></li>
+          </ul>
+        </div>
+        <div class="sidebar-box">
+          <div class="sidebar-box-head">Important Dates</div>
+          <div>
+            <div class="date-row">
+              <div class="date-name">Submission deadline</div>
+              <div class="date-val">February 11, 2027</div>
+            </div>
+            <div class="date-row">
+              <div class="date-name">Author notification</div>
+              <div class="date-val">March 18, 2027</div>
+            </div>
+            <div class="date-row">
+              <div class="date-name">Camera-ready (hard)</div>
+              <div class="date-val">April 8, 2027</div>
+            </div>
+            <div class="date-row">
+              <div class="date-name">Workshop</div>
+              <div class="date-val">July 12, 2027</div>
+            </div>
+          </div>
+          <p class="date-note">All deadlines 23:59 AoE</p>
+          <a class="sidebar-cta" href="https://seas27.hotcrp.com" target="_blank" rel="noopener">Submit on HotCRP <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>SEAS @ <a class="fse-link" href="https://conf.researchr.org/home/fse-2027" target="_blank" rel="noopener">FSE 2027</a></strong> / July 12, 2027 / Shenzhen, China</p>
+  <p>Contact: binger.chen [at] hu-berlin.de</p>
+</footer>
+
+<script>
+  const navToggle = document.querySelector('.nav-toggle');
+  navToggle.addEventListener('click', () => {
+    navToggle.setAttribute('aria-expanded', navToggle.getAttribute('aria-expanded') !== 'true');
+  });
+  document.getElementById('nav-links').addEventListener('click', e => {
+    if (e.target.closest('a')) navToggle.setAttribute('aria-expanded', 'false');
+  });
+
+  // "On this page": underline the section currently in view
+  const tocLinks = [...document.querySelectorAll('.toc a')];
+  const heads = tocLinks.map(a => document.querySelector(a.getAttribute('href')));
+  let ticking = false;
+  let lockUntil = 0; // after a click in the list, keep the clicked item while the page scrolls there
+  tocLinks.forEach(a => a.addEventListener('click', () => {
+    lockUntil = Date.now() + 1000;
+    tocLinks.forEach(b => b === a ? b.setAttribute('aria-current', 'location') : b.removeAttribute('aria-current'));
+  }));
+  function markCurrent() {
+    ticking = false;
+    if (Date.now() < lockUntil) return;
+    const atBottom = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+    let i = -1;
+    heads.forEach((h, k) => { if (h.getBoundingClientRect().top < innerHeight * 0.3) i = k; });
+    if (atBottom) i = heads.length - 1;
+    tocLinks.forEach((a, k) => k === i ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'));
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(markCurrent); } }, { passive: true });
+  markCurrent();
+</script>
+</body>
+</html>

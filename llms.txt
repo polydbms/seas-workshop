@@ -36,24 +36,20 @@ A Best Contribution Award will be presented. Selected papers will be invited to 
 ### Topics of interest
 
 - Scientific intent and workflow specification
-- Modeling and design of agentic scientific workflows
-- Dynamic planning, workflow composition & runtime adaptation
-- Workflow characteristics and knowledge representation
-- Coordination among agent, tool, data, model, and human
+- Modeling, design, and knowledge representation
+- Dynamic planning, workflow composition, and runtime adaptation
+- Coordination among agents, tools, data, models, and humans, including multi-agent settings
 - Data management and data engineering
 - Scientific constraints, compliance, and workflow invariants
-- Process mining & analytics from workflow traces
-- Coordination of multi-agent scientific workflows
+- Process mining and process analytics from workflow traces and event logs
 - Validation, conformance checking, and assurance
 - Failure diagnosis in autonomous scientific processes
 - Provenance, reproducibility, and traceability
-- Scientific workflow evolution and conclusion stability
-- Human oversight and scientific decision-making
-- Evaluation and benchmarking of agentic workflows
+- Workflow evolution and stability of scientific conclusions
+- Human oversight, safety, and privacy
+- Evaluation and benchmarking
 - Languages, platforms, and infrastructure
-- Domain-specific applications and case studies
-- Empirical studies and experience reports
-- Safety and privacy over agentic workflows
+- Domain applications, empirical studies, and experience reports
 
 ## Program (tentative)
 
