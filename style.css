@@ -393,6 +393,8 @@ h3 {
 .org-logos img.logo-tencent { height: 22px; }
 .follow-note { font-size: var(--fs-sm); color: var(--muted); margin: 1.25rem 0 0; max-width: none; }
 .sponsor-note { font-size: var(--fs-sm); color: var(--muted); margin: 1rem 0 0; text-align: center; max-width: none; }
+.sponsor-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(0,0,0,.35); }
+.sponsor-note a:hover { color: var(--accent); }
 .sponsor-logos { justify-content: center; }
 .sponsor-logos a { display: inline-flex; transition: opacity .2s; }
 .sponsor-logos a:hover { opacity: .75; }
