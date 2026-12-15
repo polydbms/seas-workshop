@@ -634,6 +634,15 @@ footer {
 footer p { font-family: 'Outfit', sans-serif; font-size: var(--fs-sm); color: var(--hero-muted); max-width: none; }
 footer a { color: var(--hero-acc); }
 footer strong { color: var(--hero-text); }
+.social { display: flex; gap: 8px; }
+.social a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 50%;
+  color: var(--hero-muted);
+  border: 1px solid rgba(255,255,255,.18);
+  transition: color .15s, border-color .15s;
+}
+.social a:hover, .social a:focus-visible { color: var(--hero-acc); border-color: var(--hero-acc); }
 
 /* ── Responsive ──────────────────────────────────────── */
 @media (max-width: 1280px) {
